@@ -17,13 +17,13 @@ Si suponemos una frecuencia de 440Hz la señal resultante tendría la siguiente 
 ![sinusoide](https://github.com/MIDIMakerEHU2018/midimaker.py/blob/master/images/sinusoide.png)
 
 Y si se observa en el dominio de la frecuencia, a partir de 0, se puede observar una única componente en 440Hz:
-![espectroSinusoide](https://github.com/MIDIMakerEHU2018/midimaker.py/blob/master/images/espectro - sinusoide.png)
+![espectroSinusoide](https://github.com/MIDIMakerEHU2018/midimaker.py/blob/master/images/espectro%20-%20sinusoide.png)
 
 Asociando esto con el ámbito musical, la nota asociada a esa determinada frecuencia es la que se denomina La4, que en un archivo MIDI se identifica con el valor 69.
 
 En el caso ideal resulta un análisis sencillo, ya que basta con considerar la única componente frecuencial que se encuentra al llevar a cabo el análisis en el dominio de la frecuencia. Sin embargo, al analizar sonidos producidos por instrumentos musicales reales, el análisis resulta más complejo. Esto se debe a que las señales de audio, aunque periódicas, no se pueden aproximar a una única componente senoidal, sino a una suma de componentes, lo que resulta en varias componentes frecuenciales.
 
-![espectroComponentes](https://github.com/MIDIMakerEHU2018/midimaker.py/blob/master/images/espectro - componentes.png)
+![espectroComponentes](https://github.com/MIDIMakerEHU2018/midimaker.py/blob/master/images/espectro%20-%20componentes.png)
 
 En este caso, para identificar el valor de la nota correspondiente a ese sonido es necesario identificar aquella componente que se corresponde con el armónico fundamental. A veces este armónico fundamental se puede identificar fácilmente debido a que este corresponde a la componente de mayor amplitud. Pero dependiendo del instrumento es posible que alguna de las componentes en los armónicos de la frecuencia fundamental tenga mayor amplitud. Por ello para identificar la componente fundamental de forma precisa habría que identificarla en función del instrumento.
 

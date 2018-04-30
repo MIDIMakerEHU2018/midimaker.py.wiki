@@ -63,6 +63,8 @@ Si se quieren modificar o indicar parámetros para la selección de picos se ind
 Para el cálculo de la energía se suele emplear la función:
 > librosa.feature.rmse(y=None, S=None, frame_length=2048, hop_length=512, center=True, pad_mode='reflect')
  
+Por otra parte, para el caso de instrumentos melódicos y no-percusivos se está optando por el método "superflux onset detection". Actualmente está en fase expetimental en este programa. 
+
 ### REFERENCIAS
 
 1. Documentación de la librería librosa. Función piptrack del módulo core: https://librosa.github.io/librosa/generated/librosa.core.piptrack.html#librosa.core.piptrack (último acceso: 15/04/2018)
@@ -71,4 +73,5 @@ http://snikolov.weebly.com/signal-onset-detection-in-the-visual-system.html
 3. “A tutorial on onset detection in music signals”: http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.332.989&rep=rep1&type=pdf (último acceso: 15/04/2018)
 4. Documentación de la librería librosa. Módulo onset: https://librosa.github.io/librosa/onset.html (último acceso: 15/04/2018)
 5. Documentación de la librería librosa. Función rmse del módulo feature: https://librosa.github.io/librosa/generated/librosa.feature.rmse.html (último acceso: 15/04/2018)
+6. Superflux onset detection implementation on librosa: https://librosa.github.io/librosa/auto_examples/plot_superflux.html (último acceso: 15/04/2018)
 

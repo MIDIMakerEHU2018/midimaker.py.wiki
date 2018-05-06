@@ -36,7 +36,8 @@ Para la obtención de las notas se ha empleado el método piptrack que se encuen
 Es necesario proporcionar la señal a analizar (y) y su frecuencia de muestreo (sr) si se cambia, o en su defecto el espectro de la señal (S), y es recomendable ajustar los valores fmin y fmax en función del rango de frecuencias que se quiera analizar. En el caso de señales musicales hay que ampliarlo.
 
 Esta función lleva a cabo un seguimiento del “pitch”, el valor de las notas en cada instante de tiempo, a partir de la STFT parabólicamente interpolada y filtrada. Devuelve dos matrices, una que contiene los valores de las notas y la otra que contiene las magnitudes de las componentes frecuenciales.
-Nota: Las filas de las matrices corresponden a los “bins” de la transformada de Fourier, subrangos de frecuencia, comprendidos entre las frecuencias fmin y fmax. Las columnas de las matrices corresponden a los instantes de tiempos de la señal muestreada. En aquellos bins de frecuencia en los que las componentes son despreciables en la matriz se indica 0.
+
+**Nota:** Las filas de las matrices corresponden a los “bins” de la transformada de Fourier, subrangos de frecuencia, comprendidos entre las frecuencias fmin y fmax. Las columnas de las matrices corresponden a los instantes de tiempos de la señal muestreada. En aquellos bins de frecuencia en los que las componentes son despreciables en la matriz se indica 0.
 
 A partir de este punto es necesario diferenciar la identificación de las notas en función del instrumento.
 

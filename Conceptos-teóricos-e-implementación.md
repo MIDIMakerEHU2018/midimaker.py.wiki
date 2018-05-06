@@ -6,7 +6,7 @@ Las señales de audio a tratar se tratan de señales musicales con una única l�
 ### Base teórica del algoritmo 
 Para llevar a cabo la traducción del archivo de audio a un archivo MIDI, es necesario obtener los valores de las notas en cada instante de tiempo y las duraciones de dichas notas. Para obtener esta información se procesan las señales de audio, tanto en tiempo como en frecuencia, para obtener ciertas características inherentes a estas señales que permiten identificar los parámetros necesarios.
 
-1. Obtención de los valores de las notas
+**1. Obtención de los valores de las notas**
 
 Para explicar esta parte primero se va a considerar un caso ideal en el que los sonidos que se pueden escuchar en la señal de audio son tonos puros, es decir, funciones que matemáticamente se pueden representar como señales senoidales.
 
@@ -40,7 +40,7 @@ Nota: Las filas de las matrices corresponden a los “bins” de la transformada
 
 A partir de este punto es necesario diferenciar la identificación de las notas en función del instrumento.
 
-2. Obtención de las duraciones de las notas
+**2. Obtención de las duraciones de las notas**
 
 Para la obtención de las duraciones de las notas, se va a analizar la señal detectando lo que se conoce como “ataque”, onset en señales musicales. Se basa en detectar el instante de tiempo en el que “se empieza a atacar”, es decir, el instante en el que comienza un aumento considerable de la amplitud. En la imagen es lo que se ve como un pico que supera un determinado umbral.
 

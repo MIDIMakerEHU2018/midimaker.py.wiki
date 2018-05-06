@@ -32,6 +32,7 @@ En este caso, para identificar el valor de la nota correspondiente a ese sonido 
 Para la obtención de las notas se ha empleado el método piptrack que se encuentra en el módulo core de la librería.
 
 > librosa.core.piptrack(y=None, sr=22050, S=None, n_fft=2048, hop_length=None, fmin=150.0, fmax=4000.0, threshold=0.1)
+
 Es necesario proporcionar la señal a analizar (y) y su frecuencia de muestreo (sr) si se cambia, o en su defecto el espectro de la señal (S), y es recomendable ajustar los valores fmin y fmax en función del rango de frecuencias que se quiera analizar. En el caso de señales musicales hay que ampliarlo.
 
 Esta función lleva a cabo un seguimiento del “pitch”, el valor de las notas en cada instante de tiempo, a partir de la STFT parabólicamente interpolada y filtrada. Devuelve dos matrices, una que contiene los valores de las notas y la otra que contiene las magnitudes de las componentes frecuenciales.
